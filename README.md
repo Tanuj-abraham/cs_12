@@ -46,7 +46,7 @@ If MySQL uses a different host or user, change `DB_HOST` and `DB_USER` at the to
 - **30% Difficulty**: Easy (25), Medium (60), Hard (100) scoring
 - **10% Subject Deficit**: Workload-aware neglect detection based on task count and estimated minutes
 - **Urgency Score Formula**: U = 0.60T + 0.30L + 0.10(TL/100) where T = deadline score & L = estimated task-length score.
-- **Priority Score Formula**: 0.60U + 0.30D + 1.10S where U = combined urgency score, D = difficulty score and S = subject deficit score.
+- **Priority Score Formula**: 0.60U + 0.30D + 0.10S where U = combined urgency score, D = difficulty score and S = subject deficit score.
 
 
 ### Database
